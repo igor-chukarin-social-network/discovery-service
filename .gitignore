@@ -19,6 +19,9 @@ target/
 *.iml
 *.ipr
 
+### Giga Ide ###
+.gigaide
+
 ### NetBeans ###
 /nbproject/private/
 /nbbuild/
